@@ -4006,5 +4006,61 @@
     ],
     "tags": [],
     "aiSummary": "面向 AI Agent 的轻量级 Sandbox 服务，强调即时启动、并发运行与安全隔离，为智能体提供独立执行环境，适用于需要快速创建和管理沙箱的自动化任务及工具调用场景。"
+  },
+  {
+    "fullName": "anthropics/claude-quickstarts",
+    "categories": [
+      "LLM 大模型"
+    ],
+    "tags": [],
+    "aiSummary": "面向 Claude API 的应用启动项目集合，提供可扩展的 Quickstart 示例，帮助开发者快速构建、定制并部署基于 LLM 的应用。"
+  },
+  {
+    "fullName": "it235/multica-best-practices",
+    "categories": [
+      "AI Agent 智能体"
+    ],
+    "tags": [],
+    "aiSummary": "面向 Multica 的双语实战模板库，提供可复用的 Agent、Squad 与 Skill 配置，覆盖从 PRD、Issue 到 CI/CD 的角色协作、流程门禁及平台对接。"
+  },
+  {
+    "fullName": "multica-ai/multica-cli",
+    "categories": [
+      "AI Agent 智能体"
+    ],
+    "tags": [],
+    "aiSummary": "面向本地 Coding Agent 的可移植 Skill，通过 CLI 操作 Multica 平台，让 Claude Code、Codex、Cursor 等智能体参与编码任务的运行与管理。"
+  },
+  {
+    "fullName": "Innei/artideck",
+    "categories": [
+      "DevTools 开发者工具"
+    ],
+    "tags": [],
+    "aiSummary": "为 Coding Agent 提供可视化产物与人工评审工具，支持生成 Artboard、设计文档、白板、演示稿和验证报告，让开发者直接在页面选择、评论并确认方案。"
+  },
+  {
+    "fullName": "concord-net/FlClash",
+    "categories": [
+      "Network 网络"
+    ],
+    "tags": [],
+    "aiSummary": "基于 ClashMeta 与 Flutter 的跨平台代理客户端，提供简洁易用的网络代理界面，支持多种代理协议，适合跨设备使用，且保持开源、无广告。"
+  },
+  {
+    "fullName": "jackwener/twitter-cli",
+    "categories": [
+      "CLI 命令行"
+    ],
+    "tags": [],
+    "aiSummary": "用于 Twitter/X 的 Python CLI 工具，支持在 Terminal 中浏览 Feed、Bookmarks 和用户 Timeline，为偏好命令行的用户提供社交内容访问方式。"
+  },
+  {
+    "fullName": "made-in-common/taze",
+    "categories": [
+      "CLI 命令行"
+    ],
+    "tags": [],
+    "aiSummary": "用于保持项目依赖更新的现代 CLI 工具，基于 TypeScript 开发，可通过 npx 快速运行，并支持递归处理 Monorepo 中的多个项目，简化依赖维护。"
   }
 ]
