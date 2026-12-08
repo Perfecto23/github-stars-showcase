@@ -4062,5 +4062,29 @@
     ],
     "tags": [],
     "aiSummary": "用于保持项目依赖更新的现代 CLI 工具，基于 TypeScript 开发，可通过 npx 快速运行，并支持递归处理 Monorepo 中的多个项目，简化依赖维护。"
+  },
+  {
+    "fullName": "Parcha-ai/agentrun",
+    "categories": [
+      "AI Agent 智能体"
+    ],
+    "tags": [],
+    "aiSummary": "开源 Agent 操作系统，可搭配不同 agent harness、算力和模型，提供自我改进、durable execution 与 control plane，提升运行容错能力并减少 token 消耗。"
+  },
+  {
+    "fullName": "ARahim3/DigUp",
+    "categories": [
+      "Desktop 桌面端"
+    ],
+    "tags": [],
+    "aiSummary": "跨平台本地文件搜索应用，基于 EmbeddingGemma 2 实现 on-device semantic search，可按内容查找照片、文档、音视频与代码，支持 macOS、Windows 和 Linux。"
+  },
+  {
+    "fullName": "openartifactsai/open-artifacts",
+    "categories": [
+      "DevTools 开发者工具"
+    ],
+    "tags": [],
+    "aiSummary": "面向 coding agents 的本地 Artifact 工具，不绑定特定 Agent 或模型，支持编辑、评论和导出幻灯片、UI 设计、白板与文档等内容，所有产物以普通文件保存。"
   }
 ]
