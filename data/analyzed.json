@@ -4086,5 +4086,21 @@
     ],
     "tags": [],
     "aiSummary": "面向 coding agents 的本地 Artifact 工具，不绑定特定 Agent 或模型，支持编辑、评论和导出幻灯片、UI 设计、白板与文档等内容，所有产物以普通文件保存。"
+  },
+  {
+    "fullName": "tisfeng/Easydict",
+    "categories": [
+      "Desktop 桌面端"
+    ],
+    "tags": [],
+    "aiSummary": "基于 Swift 开发的 macOS 词典与翻译 App，支持离线 OCR、Apple 系统词典与翻译，并集成 OpenAI、Gemini、DeepL 等多种服务，便于日常查词与文本翻译。"
+  },
+  {
+    "fullName": "itsSIGI/PixCape",
+    "categories": [
+      "Desktop 桌面端"
+    ],
+    "tags": [],
+    "aiSummary": "开源跨平台动态鼠标指针切换与像素创作应用，采用通用 Desktop 切换引擎和可扩展主题包架构，内置 42 款动态 Cursor 主题及双倍率手绘像素精灵，支持桌面个性化。"
   }
 ]
